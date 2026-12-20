@@ -227,8 +227,9 @@ export const InvitationCard: React.FC = () => {
                     {weddingConfig.groom.fatherBengali} ও {weddingConfig.groom.motherBengali}
                   </p>
                   <p className="font-sans text-[10px] text-espresso/75">
-                    Bride&apos;s Parents: {weddingConfig.bride.father} &amp;{' '}
-                    {weddingConfig.bride.mother}
+                    {weddingConfig.bride.father && weddingConfig.bride.mother
+                      ? `Bride's Parents: ${weddingConfig.bride.father} & ${weddingConfig.bride.mother}`
+                      : `In union with: ${weddingConfig.bride.familyName} (${weddingConfig.bride.familyNameBengali})`}
                   </p>
                 </div>
               </div>
@@ -440,7 +441,9 @@ export const InvitationCard: React.FC = () => {
                   letterSpacing: '0.05em',
                 }}
               >
-                Bride&apos;s Family: {weddingConfig.bride.father} &amp; {weddingConfig.bride.mother}
+                {weddingConfig.bride.father && weddingConfig.bride.mother
+                  ? `Bride's Family: ${weddingConfig.bride.father} & ${weddingConfig.bride.mother}`
+                  : `In union with: ${weddingConfig.bride.familyName} (${weddingConfig.bride.familyNameBengali})`}
               </p>
             </div>
 

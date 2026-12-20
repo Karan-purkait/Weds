@@ -78,8 +78,8 @@ export const weddingConfig = {
       'With immense joy and blessings, our family cordially invites you to celebrate the wedding of our beloved son.',
     heroInviteLine:
       'Together with our families, we invite you to witness the beginning of a beautiful journey.',
-    envelopeInitialsBengali: 'আ · অ',
-    seoTitle: 'Abesh & Ananya | শুভ বিবাহের সাদর আমন্ত্রণ',
+    envelopeInitialsBengali: 'আ · প',
+    seoTitle: 'Abesh & Prativa | শুভ বিবাহের সাদর আমন্ত্রণ',
   },
 
   groom: {
@@ -100,21 +100,20 @@ export const weddingConfig = {
   } satisfies PersonProfile,
 
   bride: {
-    name: 'Ananya Chatterjee',
-    bengaliName: 'অনন্যা চট্টোপাধ্যায়',
-    initials: 'অ',
-    father: 'Sri Subir Chatterjee',
-    mother: 'Smt. Debjani Chatterjee',
-    fatherBengali: 'শ্রী সুবীর চট্টোপাধ্যায়',
-    motherBengali: 'শ্রীমতী দেবযানী চট্টোপাধ্যায়',
-    familyName: 'Chatterjee Family',
-    familyNameBengali: 'চট্টোপাধ্যায় পরিবার',
+    name: 'Prativa Ghosh',
+    bengaliName: 'প্রতিভা ঘোষ',
+    initials: 'প',
+    father: '',
+    mother: '',
+    fatherBengali: '',
+    motherBengali: '',
+    familyName: 'Ghosh Family',
+    familyNameBengali: 'ঘোষ পরিবার',
     familyAddress: '14B Hindustan Park, Ballygunge, Kolkata 700029',
     familyAddressBengali: '১৪বি হিন্দুস্থান পার্ক, বালিগঞ্জ, কলকাতা ৭০০০২৯',
-    grandparents: 'Late Sri Haripada & Smt. Renuka Chatterjee',
     bio: 'An architect with a heart rooted in Tagore melodies, heritage courtyards, and quiet monsoon afternoons over Darjeeling tea.',
     image: './images/bride.jpg',
-    alt: 'Ananya Chatterjee in a crimson gold-woven Banarasi saree and traditional Bengali shola mukut',
+    alt: 'Prativa Ghosh in a crimson gold-woven Banarasi saree and traditional Bengali shola mukut',
   } satisfies PersonProfile,
 
   hero: {
@@ -167,7 +166,7 @@ export const weddingConfig = {
       '-এর সহিত শুভ বিবাহ অনুষ্ঠানে আপনাদের সপরিবারে উপস্থিত থেকে নবদম্পতিকে আশীর্বাদ ও শুভেচ্ছা জানানোর জন্য সাদর আমন্ত্রণ জানাচ্ছি।',
     backHeading: 'শুভ বিবাহের সাদর আমন্ত্রণ',
     backBody1:
-      'পরম করুণাময়ের অশেষ কৃপায় এবং আপনাদের আশীর্বাদে আমাদের পরিবারের পরম আনন্দের মুহূর্তে আমাদের প্রিয় পুত্র আবেশ পুরকাইত-এর সহিত অনন্যা চট্টোপাধ্যায়-এর শুভ বিবাহ অনুষ্ঠিত হতে চলেছে।',
+      'পরম করুণাময়ের অশেষ কৃপায় এবং আপনাদের আশীর্বাদে আমাদের পরিবারের পরম আনন্দের মুহূর্তে আমাদের প্রিয় পুত্র আবেশ পুরকাইত-এর সহিত প্রতিভা ঘোষ-এর শুভ বিবাহ অনুষ্ঠিত হতে চলেছে।',
     backBody2:
       'এই শুভ পরিণয় অনুষ্ঠানে আপনাদের সপরিবারে উপস্থিত থেকে নবদম্পতিকে আশীর্বাদ ও শুভেচ্ছা জানানোর জন্য সাদর আমন্ত্রণ জানাচ্ছি।',
     englishBlessing:
@@ -218,7 +217,7 @@ export const weddingConfig = {
       bengaliTitle: 'আংটি বদল',
       englishTitle: 'Engagement',
       date: 'August 2026',
-      location: 'Chatterjee Family Residence',
+      location: 'Ghosh Family Residence',
       description:
         'Blessed with dhak, shankhadhwani, uludhwani, and elders’ heartfelt Ashirbad, two families became one amid crimson silk, alta, and heirloom gold.',
       image: './images/story-engagement.jpg',
@@ -249,7 +248,7 @@ export const weddingConfig = {
       startTime: '12:30',
       endTime: '15:30',
       displayTime: '12:30 PM – 3:30 PM',
-      venue: 'Chatterjee Residence Courtyard',
+      venue: 'Ghosh Family Courtyard',
       address: '14B Hindustan Park, Ballygunge, Kolkata 700029',
       description:
         'Join us for the joyous traditional pre-wedding feast to be served on heirloom kansa platters and banana leaves, celebrating family love and culinary heritage.',

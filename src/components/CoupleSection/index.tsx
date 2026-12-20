@@ -132,28 +132,49 @@ const FamilyCard: React.FC<FamilyCardProps> = ({
             <div className="gold-rule my-5 w-full md:w-4/5" />
 
             <dl className="space-y-3 text-sm sm:text-base">
-              <div>
-                <dt className="font-sans text-[10px] uppercase tracking-[0.24em] text-gold-300/75">
-                  Father · পিতা
-                </dt>
-                <dd className="mt-0.5 font-serif text-lg text-ivory">
-                  {profile.father}{' '}
-                  <span className="font-bengali text-sm text-gold-200/85">
-                    ({profile.fatherBengali})
-                  </span>
-                </dd>
-              </div>
-              <div>
-                <dt className="font-sans text-[10px] uppercase tracking-[0.24em] text-gold-300/75">
-                  Mother · মাতা
-                </dt>
-                <dd className="mt-0.5 font-serif text-lg text-ivory">
-                  {profile.mother}{' '}
-                  <span className="font-bengali text-sm text-gold-200/85">
-                    ({profile.motherBengali})
-                  </span>
-                </dd>
-              </div>
+              {profile.father && (
+                <div>
+                  <dt className="font-sans text-[10px] uppercase tracking-[0.24em] text-gold-300/75">
+                    Father · পিতা
+                  </dt>
+                  <dd className="mt-0.5 font-serif text-lg text-ivory">
+                    {profile.father}{' '}
+                    {profile.fatherBengali && (
+                      <span className="font-bengali text-sm text-gold-200/85">
+                        ({profile.fatherBengali})
+                      </span>
+                    )}
+                  </dd>
+                </div>
+              )}
+              {profile.mother && (
+                <div>
+                  <dt className="font-sans text-[10px] uppercase tracking-[0.24em] text-gold-300/75">
+                    Mother · মাতা
+                  </dt>
+                  <dd className="mt-0.5 font-serif text-lg text-ivory">
+                    {profile.mother}{' '}
+                    {profile.motherBengali && (
+                      <span className="font-bengali text-sm text-gold-200/85">
+                        ({profile.motherBengali})
+                      </span>
+                    )}
+                  </dd>
+                </div>
+              )}
+              {!profile.father && !profile.mother && (
+                <div>
+                  <dt className="font-sans text-[10px] uppercase tracking-[0.24em] text-gold-300/75">
+                    Family · পরিবার
+                  </dt>
+                  <dd className="mt-0.5 font-serif text-lg text-ivory">
+                    {profile.familyName}{' '}
+                    <span className="font-bengali text-sm text-gold-200/85">
+                      ({profile.familyNameBengali})
+                    </span>
+                  </dd>
+                </div>
+              )}
               {profile.grandparents && (
                 <div>
                   <dt className="font-sans text-[10px] uppercase tracking-[0.24em] text-gold-300/70">
@@ -206,7 +227,7 @@ export const CoupleSection: React.FC = () => {
           eyebrow="Official Host Introduction · ছেলের পক্ষ"
           bengaliTitle="পরিবার পরিচিতি"
           englishTitle="Introducing Both Families"
-          subtitle="With immense joy, the Purkait family cordially invites you to join us as our beloved son prepares to begin his new chapter with Ananya."
+          subtitle="With immense joy, the Purkait family cordially invites you to join us as our beloved son prepares to begin his new chapter with Prativa."
         />
 
         <div className="space-y-12">
