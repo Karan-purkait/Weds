@@ -263,7 +263,7 @@ export const CoupleSection: React.FC = () => {
             profile={weddingConfig.bride}
             familyHeadingBengali="কনের পরিবার"
             familyHeadingEnglish="The Bride's Family"
-            personLabel="The Bride · শুভকন্যা"
+            personLabel="The Bride · পাত্রী"
             delay={0.14}
           />
         </div>
