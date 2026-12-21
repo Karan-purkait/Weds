@@ -194,11 +194,11 @@ export const weddingConfig = {
       bengaliTitle: 'প্রথম দেখা',
       englishTitle: 'First Meeting',
       date: '2018',
-      location: 'Tuition Class Courtyard',
+      location: 'School-Days Tuition',
       description:
-        'Two bicycles parked in warm morning sunlight outside tuition class, a quiet glance, and a gentle smile that began the most beautiful chapter of their lives.',
-      image: './images/abesh-prativa-first-meet.jpg',
-      alt: 'Abesh Purkait and Prativa Ghosh with their bicycles outside tuition class',
+        'Golden dappled sunlight outside tuition class during school days, notebooks held close, backpacks slung over shoulders, and two shy walks side by side that quietly began a lifelong story.',
+      image: './images/abesh-prativa-college-first-meet.jpg',
+      alt: 'Abesh Purkait and Prativa Ghosh walking together outside tuition class during school days',
     },
     {
       id: 'friendship',
@@ -401,11 +401,11 @@ export const weddingConfig = {
     },
     {
       id: 'gal-7',
-      title: 'Abesh & Prativa — First Meeting',
-      bengaliCaption: 'প্রথম দেখার সেই সকাল',
+      title: 'Abesh & Prativa — School-Days Tuition',
+      bengaliCaption: 'স্কুল জীবনের টিউশনে প্রথম দেখা',
       category: 'Pre-wedding',
-      image: './images/abesh-prativa-first-meet.jpg',
-      alt: 'Abesh Purkait and Prativa Ghosh with their bicycles outside tuition class',
+      image: './images/abesh-prativa-college-first-meet.jpg',
+      alt: 'Abesh Purkait and Prativa Ghosh walking together outside tuition class during school days',
       aspect: 'landscape',
     },
     {
