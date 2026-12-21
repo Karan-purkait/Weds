@@ -57,7 +57,7 @@ export const Countdown: React.FC = () => {
         <SectionHeader
           eyebrow="Asia/Kolkata · IST"
           bengaliTitle="শুভ মুহূর্তের অপেক্ষায়"
-          englishTitle="Counting Down to the Wedding"
+          englishTitle="Counting Down to the Celebration"
           subtitle={`${weddingConfig.wedding.displayDateBengali} · ${weddingConfig.wedding.displayTime}`}
         />
 

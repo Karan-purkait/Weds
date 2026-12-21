@@ -415,10 +415,10 @@ export const EnvelopeIntro: React.FC<EnvelopeIntroProps> = ({
                 </p>
 
                 <p className="mt-1 font-sans text-[10px] uppercase tracking-[0.18em] text-gold-200/95 sm:mt-1.5 sm:text-xs sm:tracking-[0.24em]">
-                  {weddingConfig.wedding.displayDate}
+                  Friday, 29 January 2027 · শুভ বিবাহ
                 </p>
                 <p className="mt-0.5 font-serif text-xs italic text-cream/85 sm:hidden">
-                  {weddingConfig.wedding.venue}
+                  {weddingConfig.wedding.weddingVenue}
                 </p>
 
                 <div className="mt-4 flex w-full items-center justify-center gap-2.5 sm:mt-5 sm:gap-7">

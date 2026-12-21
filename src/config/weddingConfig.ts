@@ -125,14 +125,14 @@ export const weddingConfig = {
   },
 
   wedding: {
-    date: '2027-01-29',
+    date: '2027-01-31',
     time: '18:30',
     timezone: 'Asia/Kolkata',
-    displayDate: 'Friday, 29 January 2027',
-    displayDateBengali: '১৪ ই মাঘ, ১৪৩৩ · ২৯ শে জানুয়ারী, ২০২৭',
-    displayTime: 'Gaye Holud & Shubho Bibaho (বিবাহ বাসর: মোজপুর, দত্তপুর, তারকেশ্বর)',
-    receptionDate: 'Sunday, 31 January 2027',
-    receptionDateBengali: '১৬ ই মাঘ, ১৪৩৩ · ৩১ শে জানুয়ারী, ২০২৭ (রবিবার সন্ধ্যায়)',
+    displayDate: 'Sunday, 31 January 2027',
+    displayDateBengali: '১৬ ই মাঘ, ১৪৩৩ · ৩১ শে জানুয়ারী, ২০২৭',
+    displayTime: 'রবিবার সন্ধ্যায় · 6:30 PM onwards',
+    receptionDate: 'Friday, 29 January 2027',
+    receptionDateBengali: '১৪ ই মাঘ, ১৪৩৩ · ২৯ শে জানুয়ারী, ২০২৭ (বিবাহ বাসর: তারকেশ্বর)',
     venue: 'Mohan Kuthir (মোহন কুঠির)',
     address: 'Paschim Gopinathpur, Haripal, Hooghly, 712403, West Bengal, India',
     weddingVenue: 'Mojpur, Dattapur, Tarakeswar, Hooghly',
@@ -233,8 +233,8 @@ export const weddingConfig = {
       location: 'Ghosh Family Residence',
       description:
         'Blessed with dhak, shankhadhwani, uludhwani, and elders’ heartfelt Ashirbad, two families became one amid crimson silk, alta, and heirloom gold.',
-      image: './images/story-engagement.jpg',
-      alt: 'Bride and groom holding hands during Ashirbad adorned with red alta and shankha-pola bangles',
+      image: './images/story-engagement-anamika.jpg',
+      alt: 'Bride and groom holding hands during Ashirbad with the gold engagement ring on her ring finger (অনামিকা), red alta, and shankha-pola bangles',
     },
     {
       id: 'wedding',
@@ -377,8 +377,8 @@ export const weddingConfig = {
       title: 'Ashirbad Blessings',
       bengaliCaption: 'আশীর্বাদের শুভক্ষণে',
       category: 'Engagement',
-      image: './images/story-engagement.jpg',
-      alt: 'Close-up of Ashirbad hands adorned with red alta and shankha-pola',
+      image: './images/story-engagement-anamika.jpg',
+      alt: 'Close-up of Ashirbad hands with the gold engagement ring on her ring finger (অনামিকা), red alta, and shankha-pola',
       aspect: 'landscape',
     },
     {

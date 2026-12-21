@@ -79,34 +79,30 @@ export const Hero: React.FC = () => {
       {/* Center Foreground Content */}
       <motion.div
         style={{ y: contentY, opacity: contentOpacity }}
-        className="relative z-10 mx-auto w-full max-w-4xl px-4 pb-24 pt-24 text-center sm:px-8 sm:pb-20 sm:pt-28"
+        className="relative z-10 mx-auto w-full max-w-4xl px-4 pb-32 pt-24 text-center sm:px-8 sm:pb-24 sm:pt-28"
       >
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-          className="mb-3 flex flex-col items-center gap-2 sm:mb-4"
+          className="mb-3 flex flex-col items-center gap-2.5 sm:mb-4"
         >
           <span className="inline-flex items-center gap-2 rounded-full border border-gold-400/45 bg-maroon-950/65 px-3.5 py-1 font-bengali text-[11px] tracking-wide text-gold-200 backdrop-blur-sm sm:px-4 sm:text-xs">
             {weddingConfig.site.hostBadgeBengali}
           </span>
           <div className="flex items-center justify-center gap-2.5 sm:gap-4">
             <BrassDiya className="h-6 w-6 shrink-0 text-gold-300 sm:h-7 sm:w-7" />
-            <span className="font-bengali text-sm font-medium tracking-[0.12em] text-gold-200 sm:text-xl sm:tracking-[0.16em]">
-              {weddingConfig.site.taglineBengali} · {weddingConfig.site.taglineSubBengali}
-            </span>
+            <h1 className="text-gold-foil animate-gold-shimmer inline-flex items-center gap-3 font-bengali text-[2.2rem] font-semibold leading-snug sm:text-5xl md:text-[3.6rem]">
+              <span className="h-1.5 w-1.5 rounded-full bg-gold-300" />
+              {weddingConfig.site.taglineBengali}
+              <span className="h-1.5 w-1.5 rounded-full bg-gold-300" />
+            </h1>
             <BrassDiya className="h-6 w-6 shrink-0 text-gold-300 sm:h-7 sm:w-7" />
           </div>
+          <p className="font-bengali text-xs tracking-[0.2em] text-gold-200/90 sm:text-sm">
+            ১৪ ই মাঘ, ১৪৩৩ · ২৯ শে জানুয়ারী, ২০২৭
+          </p>
         </motion.div>
-
-        <motion.h1
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-          className="text-gold-foil animate-gold-shimmer font-bengali text-[1.9rem] font-semibold leading-snug sm:text-5xl md:text-[3.45rem]"
-        >
-          {weddingConfig.site.heroHeadingBengali}
-        </motion.h1>
 
         <motion.p
           initial={{ opacity: 0, y: 16 }}
@@ -121,7 +117,7 @@ export const Hero: React.FC = () => {
           initial={{ opacity: 0, scale: 0.94 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.9, delay: 0.3 }}
-          className="my-4 flex items-center justify-center gap-3 sm:my-5 sm:gap-4"
+          className="my-5 flex items-center justify-center gap-3 sm:my-6 sm:gap-4"
         >
           <span className="h-px w-12 bg-gradient-to-r from-transparent to-gold-300/80 sm:w-28" />
           <LotusMotif className="h-6 w-10 text-gold-200 sm:h-7 sm:w-12" />
@@ -135,33 +131,20 @@ export const Hero: React.FC = () => {
           transition={{ duration: 0.95, delay: 0.38 }}
           className="space-y-0.5 sm:space-y-1"
         >
-          <p className="font-display text-[2.05rem] font-semibold leading-tight tracking-wide text-ivory drop-shadow-[0_6px_22px_rgba(0,0,0,0.65)] sm:text-6xl md:text-[4.25rem]">
+          <p className="font-display text-[2.15rem] font-semibold leading-tight tracking-wide text-ivory drop-shadow-[0_6px_22px_rgba(0,0,0,0.65)] sm:text-6xl md:text-[4.25rem]">
             {weddingConfig.groom.name}
           </p>
           <p className="font-serif text-2xl italic text-gold-300 sm:text-4xl">&amp;</p>
-          <p className="font-display text-[2.05rem] font-semibold leading-tight tracking-wide text-ivory drop-shadow-[0_6px_22px_rgba(0,0,0,0.65)] sm:text-6xl md:text-[4.25rem]">
+          <p className="font-display text-[2.15rem] font-semibold leading-tight tracking-wide text-ivory drop-shadow-[0_6px_22px_rgba(0,0,0,0.65)] sm:text-6xl md:text-[4.25rem]">
             {weddingConfig.bride.name}
           </p>
         </motion.div>
 
         <motion.p
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, delay: 0.5 }}
-          className="mx-auto mt-4 max-w-2xl font-bengali text-[13px] leading-[1.82] text-cream/90 sm:mt-5 sm:text-base"
-        >
-          {weddingConfig.invitationText.openingLine2}, {weddingConfig.invitationText.openingLead}{' '}
-          <strong className="text-gold-200">{weddingConfig.groom.bengaliName}</strong>{' '}
-          {weddingConfig.invitationText.openingMid}{' '}
-          <strong className="text-gold-200">{weddingConfig.bride.bengaliName}</strong>
-          {weddingConfig.invitationText.openingEnd}
-        </motion.p>
-
-        <motion.p
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, delay: 0.58 }}
-          className="mx-auto mt-2.5 max-w-xl font-serif text-sm italic text-cream/85 sm:mt-3 sm:text-lg"
+          transition={{ duration: 0.9, delay: 0.52 }}
+          className="mx-auto mt-4 max-w-xl font-serif text-sm italic text-cream/85 sm:mt-5 sm:text-lg"
         >
           {weddingConfig.site.heroInviteLine}
         </motion.p>
@@ -170,27 +153,27 @@ export const Hero: React.FC = () => {
         <motion.div
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, delay: 0.64 }}
+          transition={{ duration: 0.9, delay: 0.6 }}
           className="mt-3.5 font-bengali text-[12px] text-gold-200/95 sm:mt-4 sm:text-sm"
         >
           বিনীত: {weddingConfig.contact.invitedByBengali} · পশ্চিম গোপীনাথপুর, হরিপাল, হুগলী
         </motion.div>
 
-        {/* Date & Venue Pills */}
+        {/* 1st Page Date & Venue = Shubho Bibaho (29 January 2027) */}
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, delay: 0.64 }}
-          className="mt-6 inline-flex w-full max-w-sm flex-col items-center gap-2.5 rounded-2xl border border-gold-400/45 bg-maroon-950/65 px-5 py-3.5 backdrop-blur-md sm:mt-8 sm:w-auto sm:max-w-none sm:flex-row sm:gap-6 sm:rounded-full sm:px-8 sm:py-4"
+          transition={{ duration: 0.9, delay: 0.68 }}
+          className="mt-6 inline-flex w-full max-w-sm flex-col items-center gap-2 rounded-2xl border border-gold-400/45 bg-maroon-950/68 px-5 py-3.5 backdrop-blur-md sm:mt-8 sm:w-auto sm:max-w-none sm:flex-row sm:gap-6 sm:rounded-full sm:px-8 sm:py-4"
         >
           <span className="inline-flex items-center gap-2 font-sans text-[11px] uppercase tracking-[0.18em] text-gold-100 sm:text-xs sm:tracking-[0.22em]">
             <Calendar className="h-3.5 w-3.5 shrink-0 text-gold-300" />
-            {weddingConfig.wedding.displayDate}
+            Friday, 29 January 2027
           </span>
           <span className="hidden h-4 w-px bg-gold-400/40 sm:block" aria-hidden="true" />
-          <span className="inline-flex items-center gap-2 font-sans text-[11px] uppercase tracking-[0.18em] text-gold-100 sm:text-xs sm:tracking-[0.22em]">
+          <span className="inline-flex items-center gap-2 font-sans text-[11px] uppercase tracking-[0.14em] text-gold-100 sm:text-xs sm:tracking-[0.2em]">
             <MapPin className="h-3.5 w-3.5 shrink-0 text-gold-300" />
-            {weddingConfig.wedding.venue}
+            {weddingConfig.wedding.weddingVenue}
           </span>
         </motion.div>
       </motion.div>
@@ -198,11 +181,11 @@ export const Hero: React.FC = () => {
       {/* Elegant Animated Scroll Indicator */}
       <a
         href="#couple"
-        aria-label="Scroll down to couple introduction"
-        className="absolute bottom-7 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-gold-200/80 transition hover:text-gold-100"
+        aria-label="Scroll down to family introduction"
+        className="absolute bottom-5 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-1.5 text-gold-200/80 transition hover:text-gold-100 sm:bottom-7 sm:gap-2"
       >
         <span className="font-sans text-[10px] uppercase tracking-[0.32em]">Scroll</span>
-        <span className="flex h-9 w-5 items-start justify-center rounded-full border border-gold-300/60 p-1.5">
+        <span className="flex h-8 w-5 items-start justify-center rounded-full border border-gold-300/60 p-1.5 sm:h-9">
           <span className="animate-scroll-dot h-2 w-1 rounded-full bg-gold-200" />
         </span>
       </a>

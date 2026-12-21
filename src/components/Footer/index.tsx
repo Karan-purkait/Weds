@@ -58,7 +58,32 @@ export const Footer: React.FC = () => {
           <p className="mt-4 font-serif text-base italic text-gold-200/85 sm:text-lg">
             পত্রদ্বারা নিমন্ত্রণের ত্রুটি মার্জনীয়।
           </p>
-          <p className="mt-2 font-bengali text-sm font-medium text-gold-100">
+
+          {/* Reception / Preetibhoj Nimontron moved here as requested (31 January 2027) */}
+          <div className="mx-auto mt-6 max-w-xl rounded-2xl border border-gold-400/35 bg-maroon-950/60 px-5 py-5 backdrop-blur-sm sm:px-7">
+            <div className="inline-flex items-center gap-2.5 rounded-full border border-gold-300/55 bg-maroon-900/75 px-5 py-1.5">
+              <span className="h-1.5 w-1.5 rounded-full bg-gold-300" />
+              <span className="text-gold-foil font-bengali text-base font-semibold tracking-wider sm:text-lg">
+                সাদর আমন্ত্রণ · প্রীতিভোজ
+              </span>
+              <span className="h-1.5 w-1.5 rounded-full bg-gold-300" />
+            </div>
+            <p className="mt-3 font-bengali text-xs leading-[1.9] text-cream/90 sm:text-sm">
+              {weddingConfig.invitationText.openingLine2}, {weddingConfig.invitationText.openingLead}{' '}
+              <strong className="text-gold-200">{weddingConfig.groom.bengaliName}</strong>{' '}
+              {weddingConfig.invitationText.openingMid}{' '}
+              <strong className="text-gold-200">{weddingConfig.bride.bengaliName}</strong>
+              {weddingConfig.invitationText.openingEnd}
+            </p>
+            <p className="mt-3 font-sans text-xs font-semibold uppercase tracking-[0.16em] text-gold-200">
+              {weddingConfig.wedding.displayDate} ({weddingConfig.wedding.displayDateBengali})
+            </p>
+            <p className="mt-1 font-serif text-sm italic text-cream/85">
+              {weddingConfig.wedding.venue}, {weddingConfig.wedding.address}
+            </p>
+          </div>
+
+          <p className="mt-6 font-bengali text-sm font-medium text-gold-100">
             বিনীত: {weddingConfig.contact.invitedByBengali}
           </p>
           <p className="mt-0.5 font-bengali text-xs text-gold-200/85">
@@ -68,16 +93,8 @@ export const Footer: React.FC = () => {
             {weddingConfig.contact.familyContactLabel}
           </p>
 
-          <div className="mt-12 inline-flex items-center gap-3 rounded-full border border-gold-400/45 bg-maroon-950/75 px-8 py-3">
-            <span className="h-1.5 w-1.5 rounded-full bg-gold-300" />
-            <span className="text-gold-foil font-bengali text-xl font-semibold tracking-widest">
-              {weddingConfig.site.taglineBengali}
-            </span>
-            <span className="h-1.5 w-1.5 rounded-full bg-gold-300" />
-          </div>
-
           <p className="mt-8 font-sans text-[11px] tracking-wider text-cream/45">
-            {weddingConfig.wedding.displayDate} · {weddingConfig.wedding.venue}, Haripal, Hooghly
+            Wedding: Friday, 29 January 2027 · Reception: Sunday, 31 January 2027
           </p>
 
           <p className="mt-4 font-sans text-[10px] tracking-[0.2em] text-gold-300/45">

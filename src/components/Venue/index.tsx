@@ -310,7 +310,7 @@ export const Venue: React.FC = () => {
                       <div>
                         <p className="text-cream/85">{weddingConfig.wedding.displayTime}</p>
                         <p className="mt-1 font-medium text-gold-100">
-                          Reception · {weddingConfig.wedding.receptionDate}
+                          Wedding Ceremony · {weddingConfig.wedding.receptionDate}
                         </p>
                         <p className="font-bengali text-xs text-gold-200/80">
                           {weddingConfig.wedding.receptionDateBengali}
