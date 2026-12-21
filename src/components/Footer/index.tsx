@@ -56,9 +56,12 @@ export const Footer: React.FC = () => {
           </p>
 
           <p className="mt-4 font-serif text-base italic text-gold-200/85 sm:text-lg">
-            With warm regards and heartfelt invitation, from the Groom&apos;s Family.
+            পত্রদ্বারা নিমন্ত্রণের ত্রুটি মার্জনীয়।
           </p>
-          <p className="mt-2 font-bengali text-sm text-gold-100">
+          <p className="mt-2 font-bengali text-sm font-medium text-gold-100">
+            বিনীত: {weddingConfig.contact.invitedByBengali}
+          </p>
+          <p className="mt-0.5 font-bengali text-xs text-gold-200/85">
             {weddingConfig.groom.fatherBengali} ও {weddingConfig.groom.motherBengali}
           </p>
           <p className="mt-1 font-sans text-xs uppercase tracking-[0.26em] text-cream/60">
@@ -75,6 +78,10 @@ export const Footer: React.FC = () => {
 
           <p className="mt-8 font-sans text-[11px] tracking-wider text-cream/45">
             {weddingConfig.wedding.displayDate} · {weddingConfig.wedding.venue}, Haripal, Hooghly
+          </p>
+
+          <p className="mt-4 font-sans text-[10px] tracking-[0.2em] text-gold-300/45">
+            Crafted with love by <span className="font-medium text-gold-200/65">Karan Purkait</span>
           </p>
         </motion.div>
       </div>

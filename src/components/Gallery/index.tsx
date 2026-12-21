@@ -89,40 +89,49 @@ export const Gallery: React.FC = () => {
           })}
         </div>
 
-        {/* Masonry-Inspired Responsive Grid (2-col on Mobile for Vogue Editorial Feel) */}
-        <div className="columns-2 gap-3 space-y-3 sm:gap-5 sm:space-y-5 lg:columns-3">
-          {filteredItems.map((item, idx) => (
-            <motion.button
-              key={item.id}
-              type="button"
-              layout
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.12 }}
-              transition={{ duration: 0.55 }}
-              onClick={() => setActiveIndex(idx)}
-              className="group relative block w-full break-inside-avoid overflow-hidden rounded-2xl border border-gold-400/40 bg-maroon-900/70 text-left shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-300"
-            >
-              <img
-                src={item.image}
-                alt={item.alt}
-                loading="lazy"
-                className="w-full object-cover transition duration-700 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-maroon-950/92 via-maroon-950/20 to-transparent p-2.5 opacity-95 transition sm:p-5 sm:opacity-0 sm:group-hover:opacity-100">
-                <span className="hidden font-sans text-[10px] uppercase tracking-[0.24em] text-gold-300 sm:block">
-                  {item.category}
-                </span>
-                <p className="mt-0.5 font-bengali text-xs font-medium text-gold-100 sm:mt-1 sm:text-lg">
-                  {item.bengaliCaption}
-                </p>
-                <div className="mt-0.5 hidden items-center justify-between sm:mt-1 sm:flex">
-                  <p className="font-display text-base italic text-ivory/90">{item.title}</p>
-                  <ZoomIn className="h-4 w-4 text-gold-200" />
+        {/* Balanced Responsive Editorial Grid (Perfectly aligned rows on Mobile & Desktop) */}
+        <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
+          {filteredItems.map((item, idx) => {
+            const isWideFeature =
+              item.aspect === 'wide' && selectedCategory === 'All';
+            return (
+              <motion.button
+                key={item.id}
+                type="button"
+                layout
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.12 }}
+                transition={{ duration: 0.5 }}
+                onClick={() => setActiveIndex(idx)}
+                className={`group relative block w-full overflow-hidden rounded-2xl border border-gold-400/40 bg-maroon-900/70 text-left shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-300 ${
+                  isWideFeature
+                    ? 'col-span-2 aspect-[16/9] lg:col-span-2 lg:h-full lg:aspect-auto'
+                    : 'aspect-[4/3]'
+                }`}
+              >
+                <img
+                  src={item.image}
+                  alt={item.alt}
+                  loading="lazy"
+                  decoding="async"
+                  className="absolute inset-0 h-full w-full object-cover object-top transition duration-700 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-maroon-950/92 via-maroon-950/20 to-transparent p-2.5 opacity-95 transition sm:p-5 sm:opacity-0 sm:group-hover:opacity-100">
+                  <span className="hidden font-sans text-[10px] uppercase tracking-[0.24em] text-gold-300 sm:block">
+                    {item.category}
+                  </span>
+                  <p className="mt-0.5 font-bengali text-xs font-medium text-gold-100 sm:mt-1 sm:text-lg">
+                    {item.bengaliCaption}
+                  </p>
+                  <div className="mt-0.5 hidden items-center justify-between sm:mt-1 sm:flex">
+                    <p className="font-display text-base italic text-ivory/90">{item.title}</p>
+                    <ZoomIn className="h-4 w-4 text-gold-200" />
+                  </div>
                 </div>
-              </div>
-            </motion.button>
-          ))}
+              </motion.button>
+            );
+          })}
         </div>
       </div>
 

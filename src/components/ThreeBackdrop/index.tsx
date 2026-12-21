@@ -56,8 +56,8 @@ export const ThreeBackdrop: React.FC<ThreeBackdropProps> = ({ intensity = 'ambie
     if (!container) return;
 
     const isMobile = window.innerWidth < 768;
-    const goldCount = isMobile ? (intensity === 'intro' ? 42 : 28) : intensity === 'intro' ? 95 : 62;
-    const petalCount = isMobile ? 8 : intensity === 'intro' ? 22 : 14;
+    const goldCount = isMobile ? (intensity === 'intro' ? 26 : 18) : intensity === 'intro' ? 78 : 50;
+    const petalCount = isMobile ? 5 : intensity === 'intro' ? 18 : 12;
 
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(
@@ -76,7 +76,7 @@ export const ThreeBackdrop: React.FC<ThreeBackdropProps> = ({ intensity = 'ambie
       return;
     }
 
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, isMobile ? 1.5 : 2));
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, isMobile ? 1.25 : 1.75));
     renderer.setSize(container.clientWidth, container.clientHeight);
     renderer.setClearColor(0x000000, 0);
     container.appendChild(renderer.domElement);

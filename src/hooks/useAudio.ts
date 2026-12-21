@@ -349,18 +349,38 @@ export function useAudio(): AudioController {
     if (typeof window === 'undefined' || !weddingConfig.audio.enabled) return;
     const el = new Audio(weddingConfig.audio.shehnai);
     el.loop = true;
+    // Start with metadata so the 5.5 MB MP3 never competes with the hero image on load
     el.preload = 'metadata';
-    el.volume = 0;
+    el.volume = isMuted ? 0 : volume;
     audioRef.current = el;
+
+    // Quietly buffer the MP3 only after the page & hero image finish loading
+    const beginBgBuffer = () => {
+      el.preload = 'auto';
+      el.load();
+    };
+    if (document.readyState === 'complete') {
+      window.setTimeout(beginBgBuffer, 600);
+    } else {
+      window.addEventListener('load', beginBgBuffer, { once: true });
+    }
 
     const handleError = () => {
       fallbackRef.current = true;
       setUsingSynthFallback(true);
     };
+    const handlePlay = () => setIsPlaying(true);
+    const handlePause = () => setIsPlaying(false);
+
     el.addEventListener('error', handleError);
+    el.addEventListener('play', handlePlay);
+    el.addEventListener('pause', handlePause);
 
     return () => {
+      window.removeEventListener('load', beginBgBuffer);
       el.removeEventListener('error', handleError);
+      el.removeEventListener('play', handlePlay);
+      el.removeEventListener('pause', handlePause);
       el.pause();
       if (fadeTimerRef.current !== null) {
         window.clearInterval(fadeTimerRef.current);
@@ -370,6 +390,7 @@ export function useAudio(): AudioController {
         synthRef.current = null;
       }
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
@@ -377,7 +398,8 @@ export function useAudio(): AudioController {
     const effectiveVol = isMuted ? 0 : volume;
     if (fallbackRef.current && synthRef.current && isPlaying) {
       synthRef.current.setVolume(effectiveVol);
-    } else if (audioRef.current && isPlaying) {
+    } else if (audioRef.current) {
+      audioRef.current.muted = isMuted;
       audioRef.current.volume = effectiveVol;
     }
   }, [isMuted, volume, isPlaying]);
@@ -413,15 +435,34 @@ export function useAudio(): AudioController {
       return;
     }
 
+    // Cancel any previous fade timer so volume applies immediately on click
+    if (fadeTimerRef.current !== null) {
+      window.clearInterval(fadeTimerRef.current);
+      fadeTimerRef.current = null;
+    }
+
     try {
-      await el.play();
-      fadeHtmlAudio(el, effectiveVol, 680);
+      // Set volume synchronously inside the click gesture for iOS Safari / Android reliability
+      el.muted = isMuted;
+      el.volume = effectiveVol;
+      if (!hasInteracted && el.currentTime > 0) {
+        el.currentTime = 0;
+      }
+      const playPromise = el.play();
+      if (playPromise !== undefined) {
+        await playPromise;
+      }
       setIsPlaying(true);
     } catch {
-      // Fallback smoothly to built-in Raag Yaman Shehnai synth when local MP3 is absent
-      startSynth(effectiveVol);
+      // Only switch to synth fallback if the audio file itself failed to load (error event).
+      // Otherwise leave fallbackRef=false so the next tap retries the real MP3 cleanly.
+      if (fallbackRef.current) {
+        startSynth(effectiveVol);
+      } else {
+        setIsPlaying(false);
+      }
     }
-  }, [fadeHtmlAudio, isMuted, startSynth, volume]);
+  }, [hasInteracted, isMuted, startSynth, volume]);
 
   const pausePlayback = useCallback(() => {
     if (fallbackRef.current && synthRef.current) {

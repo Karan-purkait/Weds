@@ -30,7 +30,7 @@ function createVenueIcon() {
     html: `
       <div style="position:relative;display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-100%);">
         <div style="background:#650D1B;color:#FFF8EA;border:2px solid #E6CA8A;border-radius:9999px;padding:4px 10px;font-family:'Lato',sans-serif;font-size:11px;font-weight:700;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,0.45);margin-bottom:5px;">
-          Purkait House
+          Mohan Kuthir (পুরকাইত বাড়ি)
         </div>
         <div style="width:22px;height:22px;border-radius:9999px 9999px 9999px 0;background:#8B1426;border:3px solid #F2D893;transform:rotate(-45deg);box-shadow:0 6px 14px rgba(0,0,0,0.45);"></div>
       </div>
@@ -241,7 +241,7 @@ export const Venue: React.FC = () => {
           eyebrow="Location & Map"
           bengaliTitle="বিবাহের স্থান"
           englishTitle="Wedding Venue & Directions"
-          subtitle="View Purkait House on the interactive map, or tap Use My Current Location to pin your live GPS location and get turn-by-turn directions."
+          subtitle="View Mohan Kuthir (Purkait House) on the interactive map, or tap Use My Current Location to pin your live GPS location and get turn-by-turn directions."
         />
 
         <div className="grid w-full grid-cols-1 overflow-hidden rounded-2xl border border-gold-400/55 bg-gradient-to-br from-maroon-800/90 to-maroon-950/95 shadow-[0_24px_70px_-24px_rgba(10,1,3,0.85)] sm:rounded-3xl lg:grid-cols-12">
@@ -307,7 +307,28 @@ export const Venue: React.FC = () => {
                     </div>
                     <div className="flex items-start gap-3">
                       <Clock className="mt-0.5 h-5 w-5 shrink-0 text-gold-300" />
-                      <p className="text-cream/85">{weddingConfig.wedding.displayTime}</p>
+                      <div>
+                        <p className="text-cream/85">{weddingConfig.wedding.displayTime}</p>
+                        <p className="mt-1 font-medium text-gold-100">
+                          Reception · {weddingConfig.wedding.receptionDate}
+                        </p>
+                        <p className="font-bengali text-xs text-gold-200/80">
+                          {weddingConfig.wedding.receptionDateBengali}
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* Printed Card Route Guide (পথনির্দেশ) */}
+                    <div className="rounded-2xl border border-gold-400/35 bg-maroon-950/65 p-3.5">
+                      <p className="font-bengali text-[11px] font-semibold text-gold-200">
+                        পথনির্দেশ (How to Reach)
+                      </p>
+                      <p className="mt-1 font-bengali text-xs leading-relaxed text-ivory/90">
+                        {weddingConfig.wedding.directionsNoteBengali}
+                      </p>
+                      <p className="mt-1 font-sans text-[11px] leading-relaxed text-cream/70">
+                        {weddingConfig.wedding.directionsNoteEnglish}
+                      </p>
                     </div>
                   </>
                 )}

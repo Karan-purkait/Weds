@@ -2,7 +2,6 @@ import React, { useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Download, RotateCw, Share2 } from 'lucide-react';
 import { weddingConfig } from '../../config/weddingConfig';
-import { downloadInvitationPdf } from '../../utils/downloadCard';
 import { buildShareWhatsAppUrl } from '../../utils/whatsapp';
 import {
   AlpanaMandala,
@@ -52,6 +51,7 @@ export const InvitationCard: React.FC = () => {
     if (!printableRef.current || downloading) return;
     setDownloading(true);
     try {
+      const { downloadInvitationPdf } = await import('../../utils/downloadCard');
       await downloadInvitationPdf(printableRef.current);
       showToast('Your royal invitation PDF has been downloaded.');
     } catch {
@@ -220,16 +220,14 @@ export const InvitationCard: React.FC = () => {
                     <span className="text-xs italic leading-none text-gold-600 sm:text-base">&amp;</span>
                     <span>{weddingConfig.bride.name}</span>
                   </p>
-                  <p className="font-bengali text-xs font-semibold text-maroon-700">
+                  <p className="font-bengali text-[10px] leading-snug text-maroon-700">
                     {weddingConfig.invitationText.regardsLine}
                   </p>
-                  <p className="font-bengali text-[11px] text-espresso/85">
-                    {weddingConfig.groom.fatherBengali} ও {weddingConfig.groom.motherBengali}
+                  <p className="font-bengali text-[10px] text-espresso/85">
+                    পাত্রের পিতা ও মাতা: {weddingConfig.groom.fatherBengali} ও {weddingConfig.groom.motherBengali}
                   </p>
                   <p className="font-sans text-[10px] text-espresso/75">
-                    {weddingConfig.bride.father && weddingConfig.bride.mother
-                      ? `Bride's Parents: ${weddingConfig.bride.father} & ${weddingConfig.bride.mother}`
-                      : `In union with: ${weddingConfig.bride.familyName} (${weddingConfig.bride.familyNameBengali})`}
+                    Bride&apos;s Parents: {weddingConfig.bride.father} &amp; {weddingConfig.bride.mother}
                   </p>
                 </div>
               </div>
@@ -239,7 +237,7 @@ export const InvitationCard: React.FC = () => {
                   {weddingConfig.wedding.displayDate} · {weddingConfig.wedding.time} IST
                 </p>
                 <p className="font-serif text-xs italic text-espresso/80">
-                  {weddingConfig.wedding.venue}, Haripal, Hooghly
+                  Reception: {weddingConfig.wedding.venue}, Haripal, Hooghly
                 </p>
               </div>
             </div>
@@ -425,12 +423,12 @@ export const InvitationCard: React.FC = () => {
               <p
                 style={{
                   fontFamily: "'Noto Serif Bengali', Georgia, serif",
-                  fontSize: '16px',
+                  fontSize: '15px',
                   color: '#FFF8EA',
                   marginTop: '8px',
                 }}
               >
-                {weddingConfig.groom.fatherBengali} ও {weddingConfig.groom.motherBengali}
+                পাত্রের পিতা ও মাতা: {weddingConfig.groom.fatherBengali} ও {weddingConfig.groom.motherBengali}
               </p>
               <p
                 style={{
@@ -441,9 +439,7 @@ export const InvitationCard: React.FC = () => {
                   letterSpacing: '0.05em',
                 }}
               >
-                {weddingConfig.bride.father && weddingConfig.bride.mother
-                  ? `Bride's Family: ${weddingConfig.bride.father} & ${weddingConfig.bride.mother}`
-                  : `In union with: ${weddingConfig.bride.familyName} (${weddingConfig.bride.familyNameBengali})`}
+                Bride&apos;s Family: {weddingConfig.bride.father} &amp; {weddingConfig.bride.mother} · {weddingConfig.bride.familyAddress}
               </p>
             </div>
 

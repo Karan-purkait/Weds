@@ -43,6 +43,8 @@ export const Hero: React.FC = () => {
           transition={{ type: 'spring', stiffness: 45, damping: 20 }}
           className="h-full w-full object-cover object-[center_22%] brightness-[0.68] contrast-[1.06] saturate-[1.08]"
           loading="eager"
+          fetchPriority="high"
+          decoding="async"
         />
       </motion.div>
 
@@ -164,14 +166,14 @@ export const Hero: React.FC = () => {
           {weddingConfig.site.heroInviteLine}
         </motion.p>
 
-        {/* Groom's Parents Host Credit */}
+        {/* Host Credit (Invited By) */}
         <motion.div
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.64 }}
           className="mt-3.5 font-bengali text-[12px] text-gold-200/95 sm:mt-4 sm:text-sm"
         >
-          বিনীত: {weddingConfig.groom.fatherBengali} ও {weddingConfig.groom.motherBengali}
+          বিনীত: {weddingConfig.contact.invitedByBengali} · পশ্চিম গোপীনাথপুর, হরিপাল, হুগলী
         </motion.div>
 
         {/* Date & Venue Pills */}

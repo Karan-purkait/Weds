@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { MotionConfig } from 'framer-motion';
 import { weddingConfig } from './config/weddingConfig';
 import { useAudio } from './hooks/useAudio';
@@ -12,10 +12,13 @@ import { InvitationCard } from './components/InvitationCard';
 import { Countdown } from './components/Countdown';
 import { WeddingEvents } from './components/WeddingEvents';
 import { Gallery } from './components/Gallery';
-import { Venue } from './components/Venue';
 import { Footer } from './components/Footer';
 import { MusicPlayer } from './components/MusicPlayer';
 import { WhatsAppShare } from './components/WhatsAppShare';
+
+const Venue = lazy(() =>
+  import('./components/Venue').then((m) => ({ default: m.Venue }))
+);
 
 export function App() {
   const [introDone, setIntroDone] = useState(false);
@@ -38,8 +41,6 @@ export function App() {
   }, [introDone]);
 
   const handleFirstInteract = () => {
-    audio.playWeddingBell();
-    window.setTimeout(() => audio.playShankha(), 260);
     void audio.startWithInteraction();
   };
 
@@ -58,7 +59,9 @@ export function App() {
           <Countdown />
           <WeddingEvents />
           <Gallery />
-          <Venue />
+          <Suspense fallback={null}>
+            <Venue />
+          </Suspense>
           <Footer />
         </main>
 

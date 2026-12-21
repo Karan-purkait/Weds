@@ -5,10 +5,19 @@ export default defineConfig({
   base: './',
   plugins: [react()],
   build: {
-    chunkSizeWarningLimit: 1200,
+    chunkSizeWarningLimit: 800,
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          react: ['react', 'react-dom'],
+          motion: ['framer-motion', 'gsap'],
+          three: ['three'],
+          leaflet: ['leaflet'],
+        },
+      },
+    },
   },
   server: {
     port: 5173,
   },
 });
-

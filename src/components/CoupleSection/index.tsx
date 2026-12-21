@@ -112,6 +112,7 @@ const FamilyCard: React.FC<FamilyCardProps> = ({
                     alt={profile.alt}
                     onError={() => setImgError(true)}
                     loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover object-top transition duration-700 group-hover:scale-105"
                   />
                 )}
@@ -178,18 +179,23 @@ const FamilyCard: React.FC<FamilyCardProps> = ({
               {profile.grandparents && (
                 <div>
                   <dt className="font-sans text-[10px] uppercase tracking-[0.24em] text-gold-300/70">
-                    Blessings of Grandparents
+                    Grandparents · ঠাকুরদা ও ঠাকুরমা
                   </dt>
-                  <dd className="mt-0.5 font-sans text-xs text-cream/70">
+                  <dd className="mt-0.5 font-sans text-xs text-cream/80">
                     {profile.grandparents}
                   </dd>
+                  {profile.grandparentsBengali && (
+                    <dd className="mt-0.5 font-bengali text-xs text-gold-200/80">
+                      {profile.grandparentsBengali}
+                    </dd>
+                  )}
                 </div>
               )}
-              {isHostFamily && profile.familyAddress && (
+              {profile.familyAddress && (
                 <div className="mt-4 rounded-2xl border border-gold-400/35 bg-maroon-950/60 p-4">
                   <dt className="flex items-center justify-center gap-1.5 font-sans text-[10px] uppercase tracking-[0.24em] text-gold-300 md:justify-start">
                     <MapPin className="h-3.5 w-3.5" />
-                    Family Address · ঠিকানা
+                    {isHostFamily ? 'Family Address · নিবাস' : 'Family Address · নিবাস (বিবাহ বাসর)'}
                   </dt>
                   <dd className="mt-1 font-sans text-sm text-ivory/90">
                     {profile.familyAddress}

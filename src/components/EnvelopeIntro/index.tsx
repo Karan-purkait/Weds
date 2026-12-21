@@ -213,9 +213,10 @@ export const EnvelopeIntro: React.FC<EnvelopeIntroProps> = ({
 
   const enterMainSite = useCallback(() => {
     clearTimers();
+    onFirstInteract();
     setStage('fading');
     timersRef.current.push(window.setTimeout(() => onOpenComplete(), 680));
-  }, [clearTimers, onOpenComplete]);
+  }, [clearTimers, onFirstInteract, onOpenComplete]);
 
   const triggerOpen = useCallback(() => {
     if (stage !== 'welcome') return;
@@ -248,6 +249,8 @@ export const EnvelopeIntro: React.FC<EnvelopeIntroProps> = ({
           <motion.img
             src={weddingConfig.hero.image}
             alt={weddingConfig.hero.alt}
+            fetchPriority="high"
+            decoding="async"
             initial={{ scale: 1.08 }}
             animate={{
               scale: drapesParted ? 1.13 : 1.03,
@@ -434,7 +437,7 @@ export const EnvelopeIntro: React.FC<EnvelopeIntroProps> = ({
                 </div>
 
                 <p className="mt-2.5 font-serif text-[11px] italic text-cream/80 sm:mt-3 sm:text-xs">
-                  With temple bells, Shankha &amp; wedding music
+                  Tap to open with wedding music
                 </p>
               </div>
             </motion.div>
@@ -496,8 +499,7 @@ export const EnvelopeIntro: React.FC<EnvelopeIntroProps> = ({
                   </p>
 
                   <p className="mt-2 font-bengali text-xs font-semibold text-maroon-700 sm:text-sm">
-                    বিনীত: {weddingConfig.groom.fatherBengali} ও{' '}
-                    {weddingConfig.groom.motherBengali}
+                    বিনীত: {weddingConfig.contact.invitedByBengali} (পশ্চিম গোপীনাথপুর, হরিপাল, হুগলী)
                   </p>
 
                   <div className="mt-4 h-px w-36 bg-gold-500/60" />
@@ -506,7 +508,7 @@ export const EnvelopeIntro: React.FC<EnvelopeIntroProps> = ({
                     {weddingConfig.wedding.displayDate}
                   </p>
                   <p className="mt-0.5 font-serif text-sm italic text-maroon-700">
-                    {weddingConfig.wedding.venue}, Haripal, Hooghly
+                    Reception: {weddingConfig.wedding.venue}, Haripal, Hooghly
                   </p>
                 </div>
               </div>
