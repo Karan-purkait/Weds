@@ -72,13 +72,13 @@ export const weddingConfig = {
     hostBadgeEnglish: "From the Groom's Family",
     taglineBengali: 'শুভ বিবাহ',
     taglineSubBengali: 'সস্নেহে ও সশ্রদ্ধায়',
-    taglineEnglish: "Cordially Invited by the Groom's Family",
-    heroHeadingBengali: 'শুভ বিবাহের সাদর আমন্ত্রণ',
-    heroSubtitleBengali: 'আমাদের প্রিয় পুত্রের শুভ পরিণয়',
+    taglineEnglish: 'Shubho Bibaho · Wedding Celebration',
+    heroHeadingBengali: 'শুভ বিবাহ',
+    heroSubtitleBengali: 'শুভ পরিণয় · ১৪ ই মাঘ, ১৪৩৩',
     heroSubtitleEnglish:
-      'With immense joy and blessings, our family cordially invites you to celebrate the wedding of our beloved son.',
+      'With immense joy and blessings, our family celebrates the sacred wedding of our beloved son.',
     heroInviteLine:
-      'Together with our families, we invite you to witness the beginning of a beautiful journey.',
+      'Together with our families, we welcome you to witness the beginning of a beautiful journey.',
     envelopeInitialsBengali: 'আ · প',
     seoTitle: 'Abesh & Prativa | শুভ বিবাহের সাদর আমন্ত্রণ',
   },
@@ -169,19 +169,19 @@ export const weddingConfig = {
   },
 
   invitationText: {
-    frontTitle: 'শুভ বিবাহ',
+    frontTitle: 'প্রীতিভোজের আমন্ত্রণ',
     frontSubtitle: 'সস্নেহে ও সশ্রদ্ধায় · ছেলের পক্ষ',
     openingLine1: 'সবিনয় নিবেদন',
     openingLine2: 'সৃষ্টিকর্তার আশীর্বাদে ও প্রজাপতি ঋষির সুরমূর্ছনায়',
-    openingLead: 'আমার ভ্রাতা শ্রীযুক্ত মুচিরাম পুরকাইত এর পুত্র কল্যাণীয়',
-    openingMid: '-এর সহিত কল্যাণীয়া',
+    openingLead: 'আমাদের প্রিয়',
+    openingMid: 'ও',
     openingEnd:
-      '-র শুভ পরিণয় সু-সম্পন্ন হইবে। আগামী ১৬ ই মাঘ, ১৪৩৩ (৩১ শে জানুয়ারী, ২০২৭) রবিবার সন্ধ্যায় প্রীতিভোজে সপরিবারে উপস্থিত থেকে আশীর্বাদ করিবেন।',
-    backHeading: '॥ শ্রীশ্রীপ্রজাপতয়ে নমঃ ॥',
+      '-র নবজীবনের শুভক্ষণে আগামী ১৬ ই মাঘ, ১৪৩৩ (৩১ শে জানুয়ারী, ২০২৭) রবিবার সন্ধ্যায় প্রীতিভোজে সপরিবারে উপস্থিত থেকে আশীর্বাদ করিবেন।',
+    backHeading: '॥ প্রীতিভোজের সাদর আমন্ত্রণ ॥',
     backBody1:
-      'সবিনয় নিবেদন, মহাশয় / মহাশয়া, সৃষ্টিকর্তার আশীর্বাদে প্রজাপতি ঋষির সুরমূর্ছনায় আগামী ১৪ ই মাঘ, ১৪৩৩ (২৯ শে জানুয়ারী, ২০২৭) শুক্রবার আমার ভ্রাতা শ্রীযুক্ত মুচিরাম পুরকাইত এর পুত্র কল্যাণীয় আবেশ-এর সহিত মোজপুর, দত্তপুর, তারকেশ্বর, হুগলী নিবাসী শ্রীযুক্ত উজ্জ্বল ঘোষ মহাশয়ের কন্যা কল্যাণীয়া প্রতিভা-র শুভ পরিণয় সু-সম্পন্ন হইবে।',
+      'সবিনয় নিবেদন, মহাশয় / মহাশয়া, আগামী ১৬ ই মাঘ, ১৪৩৩ (৩১ শে জানুয়ারী, ২০২৭) রবিবার সন্ধ্যায় মিলন মধুর শুভক্ষণে আমার ভ্রাতা শ্রীযুক্ত মুচিরাম পুরকাইত এর পুত্র কল্যাণীয় আবেশ ও বধূমাতা কল্যাণীয়া প্রতিভা-কে আশীর্বাদ করিবার জন্য আপনি / আপনারা সবান্ধবে উপস্থিত থাকিবেন।',
     backBody2:
-      'এতদুপলক্ষে আগামী ১৬ ই মাঘ, ১৪৩৩ (৩১ শে জানুয়ারী, ২০২৭) রবিবার সন্ধ্যায় মিলন মধুর শুভক্ষণে আপনি / আপনারা সবান্ধবে উপস্থিত থেকে সনাতন জীবন পথের এই দুই পথিককে আশীর্বাদ করে এবং প্রীতিভোজে যোগদান করে বাধিত করিবেন। পত্রদ্বারা নিমন্ত্রণের ত্রুটি মার্জনীয়।',
+      'মোহন কুঠির, পশ্চিম গোপীনাথপুর, হরিপাল, হুগলী-তে অনুষ্ঠিত প্রীতিভোজে যোগদান করে আমাদের বাধিত করিবেন। পত্রদ্বারা নিমন্ত্রণের ত্রুটি মার্জনীয়।',
     englishBlessing:
       'With the blessings of the Almighty, Sri Haradhan Purkait & the Purkait Family cordially invite you and your family to bless Abesh & Prativa and join us for the Reception (প্রীতিভোজ) on Sunday, 31 January 2027 at Mohan Kuthir.',
     regardsLine: 'বিনীত — শ্রীযুক্ত হারাধন পুরকাইত (পশ্চিম গোপীনাথপুর, হরিপাল, হুগলী)',

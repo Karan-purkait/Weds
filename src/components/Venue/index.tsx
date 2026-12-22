@@ -238,10 +238,10 @@ export const Venue: React.FC = () => {
     <section id="venue" className="royal-damask-bg relative py-14 sm:py-28">
       <div className="mx-auto max-w-6xl px-3 sm:px-8">
         <SectionHeader
-          eyebrow="Location & Map"
-          bengaliTitle="বিবাহের স্থান"
-          englishTitle="Wedding Venue & Directions"
-          subtitle="View Mohan Kuthir (Purkait House) on the interactive map, or tap Use My Current Location to pin your live GPS location and get turn-by-turn directions."
+          eyebrow="Reception Location & Map"
+          bengaliTitle="প্রীতিভোজ ও আপ্যায়নের স্থান"
+          englishTitle="Reception Venue & Directions"
+          subtitle="View Mohan Kuthir (Purkait House), our Preetibhoj & Reception venue, on the interactive map or tap Use My Current Location for turn-by-turn directions."
         />
 
         <div className="grid w-full grid-cols-1 overflow-hidden rounded-2xl border border-gold-400/55 bg-gradient-to-br from-maroon-800/90 to-maroon-950/95 shadow-[0_24px_70px_-24px_rgba(10,1,3,0.85)] sm:rounded-3xl lg:grid-cols-12">
@@ -262,7 +262,7 @@ export const Venue: React.FC = () => {
               <p className="font-sans text-[10px] uppercase tracking-[0.3em] text-gold-300">
                 {showCurrentOnMap && userCoords
                   ? 'Showing Your Current GPS Pin'
-                  : 'Principal Ceremony Venue'}
+                  : 'Preetibhoj & Reception Venue'}
               </p>
 
               <h3 className="text-gold-foil mt-2 font-display text-2xl font-semibold sm:text-4xl">
@@ -309,12 +309,6 @@ export const Venue: React.FC = () => {
                       <Clock className="mt-0.5 h-5 w-5 shrink-0 text-gold-300" />
                       <div>
                         <p className="text-cream/85">{weddingConfig.wedding.displayTime}</p>
-                        <p className="mt-1 font-medium text-gold-100">
-                          Wedding Ceremony · {weddingConfig.wedding.receptionDate}
-                        </p>
-                        <p className="font-bengali text-xs text-gold-200/80">
-                          {weddingConfig.wedding.receptionDateBengali}
-                        </p>
                       </div>
                     </div>
 

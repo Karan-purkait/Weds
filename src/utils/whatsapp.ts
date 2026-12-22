@@ -3,11 +3,11 @@ import { weddingConfig } from '../config/weddingConfig';
 export function buildShareWhatsAppUrl(): string {
   const url = typeof window !== 'undefined' ? window.location.href : '';
   const text = [
-    `With immense joy, the ${weddingConfig.groom.familyName} (ছেলের পক্ষ) invites you to celebrate the wedding of our beloved son ${weddingConfig.groom.name} and ${weddingConfig.bride.name}!`,
+    `With immense joy, the ${weddingConfig.groom.familyName} (ছেলের পক্ষ) invites you to the Preetibhoj & Reception of ${weddingConfig.groom.name} and ${weddingConfig.bride.name}!`,
     '',
-    `Join us on ${weddingConfig.wedding.displayDate} at ${weddingConfig.wedding.venue}.`,
+    `Join us on ${weddingConfig.wedding.displayDate} at ${weddingConfig.wedding.venue}, Haripal, Hooghly.`,
     '',
-    `View our wedding invitation here:`,
+    `View our invitation here:`,
     url,
   ].join('\n');
 

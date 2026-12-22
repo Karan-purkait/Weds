@@ -10,7 +10,7 @@ const NAV_LINKS = [
   { href: '#invitation', id: 'invitation', label: 'Card', bengali: 'আমন্ত্রণ পত্র' },
   { href: '#events', id: 'events', label: 'Events', bengali: 'অনুষ্ঠানের সূচি' },
   { href: '#gallery', id: 'gallery', label: 'Gallery', bengali: 'উৎসবের ঝলক' },
-  { href: '#venue', id: 'venue', label: 'Venue', bengali: 'বিবাহের স্থান' },
+  { href: '#venue', id: 'venue', label: 'Venue', bengali: 'প্রীতিভোজের স্থান' },
 ];
 
 export const Navigation: React.FC = () => {

@@ -56,8 +56,8 @@ export const Countdown: React.FC = () => {
       <div className="mx-auto max-w-5xl px-5 text-center sm:px-8">
         <SectionHeader
           eyebrow="Asia/Kolkata · IST"
-          bengaliTitle="শুভ মুহূর্তের অপেক্ষায়"
-          englishTitle="Counting Down to the Celebration"
+          bengaliTitle="প্রীতিভোজের শুভ অপেক্ষায়"
+          englishTitle="Counting Down to the Reception"
           subtitle={`${weddingConfig.wedding.displayDateBengali} · ${weddingConfig.wedding.displayTime}`}
         />
 
@@ -73,10 +73,10 @@ export const Countdown: React.FC = () => {
               <BrassDiya className="h-10 w-10" />
             </div>
             <h3 className="text-gold-foil font-bengali text-3xl font-bold sm:text-5xl">
-              আজ আমাদের শুভ বিবাহ!
+              আজ আমাদের শুভ প্রীতিভোজ!
             </h3>
             <p className="mt-3 font-display text-2xl italic text-ivory sm:text-3xl">
-              Today is our special day!
+              Today is our Reception celebration!
             </p>
           </motion.div>
         ) : (

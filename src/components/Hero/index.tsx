@@ -149,16 +149,6 @@ export const Hero: React.FC = () => {
           {weddingConfig.site.heroInviteLine}
         </motion.p>
 
-        {/* Host Credit (Invited By) */}
-        <motion.div
-          initial={{ opacity: 0, y: 14 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, delay: 0.6 }}
-          className="mt-3.5 font-bengali text-[12px] text-gold-200/95 sm:mt-4 sm:text-sm"
-        >
-          বিনীত: {weddingConfig.contact.invitedByBengali} · পশ্চিম গোপীনাথপুর, হরিপাল, হুগলী
-        </motion.div>
-
         {/* 1st Page Date & Venue = Shubho Bibaho (29 January 2027) */}
         <motion.div
           initial={{ opacity: 0, y: 16 }}

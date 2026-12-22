@@ -64,7 +64,7 @@ export const InvitationCard: React.FC = () => {
   const handleShare = async () => {
     const shareData = {
       title: weddingConfig.site.seoTitle,
-      text: `With immense joy, the ${weddingConfig.groom.familyName} (ছেলের পক্ষ) invites you to celebrate the wedding of our beloved son ${weddingConfig.groom.name} & ${weddingConfig.bride.name} on ${weddingConfig.wedding.displayDate} at ${weddingConfig.wedding.venue}.`,
+      text: `With immense joy, the ${weddingConfig.groom.familyName} (ছেলের পক্ষ) invites you to the Preetibhoj & Reception of ${weddingConfig.groom.name} & ${weddingConfig.bride.name} on ${weddingConfig.wedding.displayDate} at ${weddingConfig.wedding.venue}, Haripal, Hooghly.`,
       url: window.location.href,
     };
 
@@ -90,10 +90,10 @@ export const InvitationCard: React.FC = () => {
     >
       <div className="mx-auto max-w-5xl px-5 sm:px-8">
         <SectionHeader
-          eyebrow="Digital Keepsake"
-          bengaliTitle="আমন্ত্রণ পত্র"
-          englishTitle="Interactive 3D Wedding Card"
-          subtitle="Tap, swipe, or click the card to flip between the royal cover and the traditional Bengali invitation message."
+          eyebrow="Digital Keepsake · ছেলের পক্ষ"
+          bengaliTitle="প্রীতিভোজের আমন্ত্রণ পত্র"
+          englishTitle="Interactive 3D Invitation Card"
+          subtitle="Tap, swipe, or click the card to flip between the royal cover and the traditional Bengali Preetibhoj invitation message."
         />
 
         {/* 3D Interactive Card Stage */}
@@ -170,7 +170,7 @@ export const InvitationCard: React.FC = () => {
                   {weddingConfig.bride.name.split(' ')[0]}
                 </h3>
                 <p className="mt-3 font-bengali text-xs text-gold-200/85">
-                  বিনীত: {weddingConfig.groom.fatherBengali} ও {weddingConfig.groom.motherBengali}
+                  {weddingConfig.invitationText.regardsLine}
                 </p>
               </div>
 
@@ -439,7 +439,7 @@ export const InvitationCard: React.FC = () => {
                   letterSpacing: '0.05em',
                 }}
               >
-                Bride&apos;s Family: {weddingConfig.bride.father} &amp; {weddingConfig.bride.mother} · {weddingConfig.bride.familyAddress}
+                Venue: {weddingConfig.wedding.venue}, Haripal, Hooghly
               </p>
             </div>
 

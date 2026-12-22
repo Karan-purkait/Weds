@@ -482,12 +482,19 @@ export const EnvelopeIntro: React.FC<EnvelopeIntroProps> = ({
                   </div>
 
                   <p className="max-w-md font-bengali text-xs leading-[1.88] text-espresso/90 sm:text-sm">
-                    {weddingConfig.invitationText.openingLine2},{' '}
-                    {weddingConfig.invitationText.openingLead}{' '}
-                    <strong className="text-maroon-700">{weddingConfig.groom.bengaliName}</strong>{' '}
-                    {weddingConfig.invitationText.openingMid}{' '}
+                    আগামী{' '}
+                    <strong className="text-maroon-700">১৪ ই মাঘ, ১৪৩৩ (২৯ শে জানুয়ারী, ২০২৭)</strong>{' '}
+                    শুক্রবার{' '}
+                    <strong className="text-maroon-700">{weddingConfig.groom.fatherBengali}</strong>{' '}
+                    ও <strong className="text-maroon-700">{weddingConfig.groom.motherBengali}</strong>
+                    -এর পুত্র{' '}
+                    <strong className="text-maroon-700">{weddingConfig.groom.bengaliName}</strong>
+                    -এর সহিত{' '}
+                    <strong className="text-maroon-700">{weddingConfig.bride.fatherBengali}</strong>{' '}
+                    ও <strong className="text-maroon-700">{weddingConfig.bride.motherBengali}</strong>
+                    -এর কন্যা{' '}
                     <strong className="text-maroon-700">{weddingConfig.bride.bengaliName}</strong>
-                    {weddingConfig.invitationText.openingEnd}
+                    -এর শুভ বিবাহ অনুষ্ঠিত হইতে চলিয়াছে।
                   </p>
 
                   <p className="mt-4 flex flex-col items-center font-display text-2xl font-bold leading-tight tracking-wide text-espresso sm:flex-row sm:justify-center sm:gap-2 sm:text-3xl">
@@ -498,17 +505,13 @@ export const EnvelopeIntro: React.FC<EnvelopeIntroProps> = ({
                     <span>{weddingConfig.bride.name.split(' ')[0]}</span>
                   </p>
 
-                  <p className="mt-2 font-bengali text-xs font-semibold text-maroon-700 sm:text-sm">
-                    বিনীত: {weddingConfig.contact.invitedByBengali} (পশ্চিম গোপীনাথপুর, হরিপাল, হুগলী)
-                  </p>
-
                   <div className="mt-4 h-px w-36 bg-gold-500/60" />
 
                   <p className="mt-3 font-sans text-[11px] font-semibold uppercase tracking-[0.2em] text-espresso/80">
-                    {weddingConfig.wedding.displayDate}
+                    Friday, 29 January 2027
                   </p>
                   <p className="mt-0.5 font-serif text-sm italic text-maroon-700">
-                    Reception: {weddingConfig.wedding.venue}, Haripal, Hooghly
+                    বিবাহ বাসর: {weddingConfig.wedding.weddingVenue}
                   </p>
                 </div>
               </div>

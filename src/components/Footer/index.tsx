@@ -94,7 +94,7 @@ export const Footer: React.FC = () => {
           </p>
 
           <p className="mt-8 font-sans text-[11px] tracking-wider text-cream/45">
-            Wedding: Friday, 29 January 2027 · Reception: Sunday, 31 January 2027
+            Reception (প্রীতিভোজ): {weddingConfig.wedding.displayDate} · {weddingConfig.wedding.venue}, Haripal, Hooghly
           </p>
 
           <p className="mt-4 font-sans text-[10px] tracking-[0.2em] text-gold-300/45">
